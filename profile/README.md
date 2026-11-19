@@ -28,6 +28,18 @@ tenlux.tech · English version
 
 ---
 
+📄 ScanClear
+
+Android-сканер документов без бликов: два кадра под разными углами, выравнивание границ, PDF.
+
+[Сайт](https://tenlux.tech/scanclear/en/) · [RuStore](https://www.rustore.ru/catalog/app/ru.scanclear.app) · [Кейс](https://tenlux.tech/en/cases/scanclear.html)
+
+🔐 TenVault
+
+Менеджер паролей для Android и Windows: Rust-ядро, SQLCipher, биометрия, синхронизация со своим сервером.
+
+[Сайт](https://tenlux.tech/tenvault/en/) · [Кейс](https://tenlux.tech/en/cases/tenvault.html)
+
 Contact
 
 · 🌐 Website: tenlux.tech
