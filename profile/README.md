@@ -49,7 +49,7 @@ Contact
 
 Support
 
-TenLux projects are free and open source. If they are useful to you, you can support development via Lava: [Support the project (English)](https://tenlux.tech/limes/support/en/) · [Поддержать проект (русский)](https://tenlux.tech/limes/support/).
+TenLux projects are free and open source. If they are useful to you, you can support development via Lava: [Support the project (English)](https://tenlux.tech/support/en/) · [Поддержать проект (русский)](https://tenlux.tech/support/).
 
 ---
 

@@ -4,5 +4,5 @@
 # Up to four custom URLs are supported. Support pages open the Lava widget
 # (EN — USD, RU — RUB); payments are processed by Lava.top.
 custom:
-  - https://tenlux.tech/limes/support/
-  - https://tenlux.tech/limes/support/en/
+  - https://tenlux.tech/support/
+  - https://tenlux.tech/support/en/
