@@ -1,0 +1,8 @@
+# Organization-wide default funding links for TenLux-dev repositories.
+# GitHub reads this .github/FUNDING.yml as the account default; individual
+# repositories also carry their own copy so the Sponsor button is explicit.
+# Up to four custom URLs are supported. Support pages open the Lava widget
+# (EN — USD, RU — RUB); payments are processed by Lava.top.
+custom:
+  - https://tenlux.tech/limes/support/
+  - https://tenlux.tech/limes/support/en/

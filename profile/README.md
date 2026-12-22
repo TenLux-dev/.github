@@ -47,6 +47,10 @@ Contact
 · 💬 Telegram: @tenlux_dev
 · 🅥 VK: vk.com/tenlux.tech
 
+Support
+
+TenLux projects are free and open source. If they are useful to you, you can support development via Lava: [Support the project (English)](https://tenlux.tech/limes/support/en/) · [Поддержать проект (русский)](https://tenlux.tech/limes/support/).
+
 ---
 
 Dark outside. Light inside.
